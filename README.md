@@ -12,4 +12,4 @@ I'm currently reading (3/21):
 - Sapiens by Yuval Noah Harari
 
 This page gets automatically updated with a Kanye Quote every 15 minutes, using [Github Actions](https://github.com/features/actions) and [kanye.rest](https://kanye.rest/).
-" We as a people will heal. We will insure the well being of each other " - Kanye West <br/> <br/>Last Updated:  Mon Dec 21 23:34:41 UTC 2026
+" My greatest award is what I'm about to do. " - Kanye West <br/> <br/>Last Updated:  Tue Dec 22 04:14:09 UTC 2026
